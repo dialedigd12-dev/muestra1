@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../Práctica"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Práctica"
+	}
+}
